@@ -6,5 +6,11 @@
     "verifier": "Johnlikesdiamond",
     "verification": "https://youtu.be/deZQ4ud7fpo?si=nac2PjxxNzzWICaD",
     "percentToQualify": 54,
-    "records": []
+    "records": [
+        {
+            "user": "Paladin46",
+            "link": "https://www.youtube.com/watch?v=p9bThYR_9zI",
+            "percent": 100
+        }
+    ],
 }
