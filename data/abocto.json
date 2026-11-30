@@ -6,7 +6,14 @@
     "verifier": "Clara",
     "verification": "https://youtu.be/sy70OO_zUJQ?si=UVizKFTU3dAsSl3G",
     "percentToQualify": 71,
-    "records": [],
+    "records": [
+        {
+            "user": "vaughn",
+            "link": "https://www.youtube.com/watch?v=TtukSLwWH5Y",
+            "percent": 100
+        }
+    ]
+}
     "tags": ["NoNG Song"]
 }
 
