@@ -6,5 +6,11 @@
     "verifier": "STARxd",
     "verification": "https://youtu.be/UN4cNfSAytQ",
     "percentToQualify": 100,
-    "records": []
+    "records": [
+        {
+            "user": "piesy",
+            "link": "https://youtu.be/nOhIrK7yvxI?si=Zy55Prz88r4Hd2Nd",
+            "percent": 100
+        }
+    ]
 }
