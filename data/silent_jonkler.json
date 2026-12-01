@@ -6,5 +6,11 @@
     "verifier": "Carv",
     "verification": "https://youtu.be/PeogFt3yMP0?si=H42836vxO2yU9TXx",
     "percentToQualify": 43,
-    "records": []
+    "records": [
+        {
+            "user": "Vallufinland",
+            "link": "https://www.youtube.com/watch?v=GF6wpaX7bK8",
+            "percent": 100
+        }
+    ]
 }
