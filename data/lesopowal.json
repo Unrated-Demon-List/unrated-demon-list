@@ -6,11 +6,5 @@
     "verifier": "Bacon",
     "verification": "https://youtu.be/RTXnFHkGO_g?si=b66EXLje9jaS4sLn",
     "percentToQualify": 60,
-    "records": [
-        {
-            "user": "lanx",
-            "link": "https://youtu.be/6po06qgfwKk?si=SK-LmItGG8QjlfL6",
-            "percent": 100
-        }
-    ]
+    "records": []
 }
