@@ -6,5 +6,11 @@
     "verifier": "sixcu",
     "verification": "https://youtu.be/lnZM57vI0n8?si=c9r26tpmi1crV4s2",
     "percentToQualify": 100,
-    "records": []
+    "records": [
+        {
+            "user": "Yammy",
+            "link": "https://www.youtube.com/watch?v=3qlvYswOs9I",
+            "percent": 100
+        }
+    ]
 }
