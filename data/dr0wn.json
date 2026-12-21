@@ -6,5 +6,11 @@
     "verifier": "merkyB",
     "verification": "https://www.youtube.com/watch?v=beiWGlSr9fg",
     "percentToQualify": 57,
-    "records": []
+     "records": [
+        {
+            "user": "s3batr0nic",
+            "link": "https://youtu.be/hjCr24mNtc4",
+            "percent": 100
+        }
+    ],
 }
