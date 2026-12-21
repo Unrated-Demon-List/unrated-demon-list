@@ -30,6 +30,11 @@
             "percent": 82
     }, 
     {
+            "user": "overconfidentgd",
+            "link": "https://youtu.be/JvP-ACjaW-U?si=Ud27mOWM49s5N7Ko",
+            "percent": 71
+    },
+    {
             "user": "SpeedyMuffin",
             "link": "https://www.twitch.tv/speedymuffin/clip/FragileVibrantGoldfishThunBeast-E3bporLGMnHDnETC?filter=clips&range=30d&sort=time",
             "percent": 64
@@ -43,11 +48,6 @@
             "user": "xarve",
             "link": "https://youtu.be/ygyyglcUwJo",
             "percent": 60
-        },
-         {
-            "user": "overconfidentgd",
-            "link": "https://youtu.be/wpfgbnTASjo",
-            "percent": 56
         },
         {
             "user": "KPGDylan",
