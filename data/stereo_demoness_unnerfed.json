@@ -10,9 +10,14 @@
     "records": [
         {
             "user": "Glow",
-            "link": "https://youtu.be/rx24NdaLQgM?si=OnchqXYstF78d78C",
+            "link": "https://youtu.be/rx24NdaLQgM",
             "percent": 100
         },
+        {
+            "user": "FACEB00K",
+            "link": "https://youtu.be/gtHQ8eu_Ia0",
+            "percent": 100
+        },    
         {
             "user": "exsii",
             "link": "https://youtu.be/18YqCjtWFi8",
