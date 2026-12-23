@@ -6,5 +6,11 @@
     "verifier": "nebnoob",
     "verification": "https://youtu.be/3mvddPaNklg?si=iDhJKXK8r9rFrWf2",
     "percentToQualify": 61,
-    "records": []
+    "records": [
+        {
+            "user": "AvainPortti",
+            "link": "https://youtu.be/mtglLfLyXpg",
+            "percent": 65
+        }
+    ]
 }
